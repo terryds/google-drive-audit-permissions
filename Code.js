@@ -14,7 +14,7 @@
 
 // ============ LICENSING ============
 
-const LICENSE_CHECKOUT_URL = 'https://terrydjony.lemonsqueezy.com/checkout/buy/07b31196-a486-47a7-a527-df65ce09ea8d';
+const LICENSE_CHECKOUT_URL = 'https://buy.polar.sh/polar_cl_W5hLH6ely6DUwb02YLfmpi06F8UwoFsdvY2MJ3gY1RY';
 const FREE_FILE_LIMIT = 15; // free tier: results are capped at this many files
 const LICENSE_PRICE = '$12'; // one-time payment for lifetime access (not a subscription)
 const SUPPORT_EMAIL = 'driveauditr@terrydjony.com';

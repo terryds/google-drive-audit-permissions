@@ -4,7 +4,7 @@ Apps Script that audits Google Drive files and their permissions. Supports on-de
 
 ## Google Sheets Template
 
-You can make a copy of the [Google Sheets template (Apps Script) link will be sent after downloading here](https://terrydjony.lemonsqueezy.com/buy/119a2350-1b18-4a16-9d13-ab023ce55830)
+You can make a copy of the [Google Sheets template (Apps Script) link will be sent after downloading here](https://buy.polar.sh/polar_cl_0N3ti3Z4W9bHODSYftzscKXjBSJ2D3ol1a1Ud2aGSvj)
 
 
 ## Tutorial
